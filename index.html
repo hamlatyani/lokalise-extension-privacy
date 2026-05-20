@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Lokalise Screenshot Extension</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        h1 { border-bottom: 2px solid #eaecef; padding-bottom: 0.3em; color: #24292e; }
+        h2 { margin-top: 24px; color: #24292e; }
+        ul { padding-left: 20px; }
+        footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #eaecef; font-size: 0.9em; color: #586069; }
+    </style>
+</head>
+<body>
+
+    <h1>Privacy Policy for Lokalise Screenshot Extension</h1>
+    <p><strong>Last updated:</strong> May 20, 2026</p>
+
+    <p>This privacy policy governs your use of the extension <strong>Lokalise Screenshot Extension</strong> ("the Extension") for Google Chrome.</p>
+
+    <h2>1. Data Collection and Usage</h2>
+    <p>The Extension is designed to assist teams in capturing screenshots for localization keys. We care deeply about your privacy:</p>
+    <ul>
+        <li><strong>No Personal Data Collection:</strong> The Extension does not collect, store, or transmit any personally identifiable information (PII) to external servers owned by the developers.</li>
+        <li><strong>Local Storage:</strong> The Extension uses <code>browser.storage.local</code> and <code>browser.storage.session</code> solely to store the extension state (enabled/disabled status) and temporary localization context (such as your temporary culture/language ID). This data remains on your local machine.</li>
+        <li><strong>Web Page Content & Screenshots:</strong> The Extension processes web page text nodes to decode zero-width unicode characters (Lokalise key metadata) and captures screenshots of the visible viewport. This process happens entirely client-side.</li>
+    </ul>
+
+    <h2>2. Third-Party API Interactions</h2>
+    <p>The Extension communicates directly with specific third-party APIs depending on your workspace actions:</p>
+    <ul>
+        <li><strong>Lucca API:</strong> The Extension interacts with your Lucca platform instance to temporarily change the localization culture/language to French (for pseudo-localization decoding) and restore it when disabled.</li>
+        <li><strong>Lokalise API:</strong> Captured screenshots and key identifiers are sent directly from your browser to the Official Lokalise API to be attached to your corresponding Lokalise projects. This data is governed by your organization's agreement with Lokalise.</li>
+    </ul>
+
+    <h2>3. Permissions Justification</h2>
+    <p>The Extension requires the following permissions to function:</p>
+    <ul>
+        <li><code>storage</code>: To persist whether the extension is active and save temporary user language preferences.</li>
+        <li><code>activeTab</code> / <code>tabs</code>: To inspect the current page's DOM for localization tags and reload the page when language configuration changes.</li>
+        <li><code>scripting</code>: To inject the content script that analyzes the page viewport and detects layout elements.</li>
+    </ul>
+
+    <h2>4. Changes to This Privacy Policy</h2>
+    <p>We may update our Privacy Policy from time to time. We advise you to review this page periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.</p>
+
+    <h2>5. Contact Us</h2>
+    <p>If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact us at your-email@example.com (or via our repository/organization page).</p>
+
+    <footer>
+        <p>© 2026 Lokalise Screenshot Extension Team. Hosted on GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
